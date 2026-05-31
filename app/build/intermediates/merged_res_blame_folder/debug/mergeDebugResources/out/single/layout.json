@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/activity_main.xml",
+        "source": "com.barinventory.app-main-62:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/dialog_recipe_edit.xml",
+        "source": "com.barinventory.app-main-62:/layout/dialog_recipe_edit.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/item_bottle.xml",
+        "source": "com.barinventory.app-main-62:/layout/item_bottle.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/fragment_bottle_detail.xml",
+        "source": "com.barinventory.app-main-62:/layout/fragment_bottle_detail.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/activity_server_setup.xml",
+        "source": "com.barinventory.app-main-62:/layout/activity_server_setup.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/activity_login.xml",
+        "source": "com.barinventory.app-main-62:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/item_user.xml",
+        "source": "com.barinventory.app-main-62:/layout/item_user.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/fragment_bottles.xml",
+        "source": "com.barinventory.app-main-62:/layout/fragment_bottles.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/dialog_bottle_edit.xml",
+        "source": "com.barinventory.app-main-62:/layout/dialog_bottle_edit.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/fragment_recipes.xml",
+        "source": "com.barinventory.app-main-62:/layout/fragment_recipes.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/item_recipe.xml",
+        "source": "com.barinventory.app-main-62:/layout/item_recipe.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/dialog_user_edit.xml",
+        "source": "com.barinventory.app-main-62:/layout/dialog_user_edit.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/dialog_recipe_detail.xml",
+        "source": "com.barinventory.app-main-62:/layout/dialog_recipe_detail.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/fragment_scan.xml",
+        "source": "com.barinventory.app-main-62:/layout/fragment_scan.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/dialog_reset_password.xml",
+        "source": "com.barinventory.app-main-62:/layout/dialog_reset_password.xml"
+    },
+    {
+        "merged": "com.barinventory.app-mergeDebugResources-59:/layout/fragment_admin.xml",
+        "source": "com.barinventory.app-main-62:/layout/fragment_admin.xml"
+    }
+]

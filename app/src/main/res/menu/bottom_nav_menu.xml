@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_bottles"
+        android:icon="@drawable/ic_bottles"
+        android:title="@string/nav_bottles"/>
+    <item android:id="@+id/nav_recipes"
+        android:icon="@drawable/ic_cocktail"
+        android:title="@string/nav_recipes"/>
+    <item android:id="@+id/nav_scan"
+        android:icon="@drawable/ic_barcode"
+        android:title="@string/nav_scan"/>
+    <item android:id="@+id/nav_admin"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/nav_admin"/>
+</menu>

@@ -1,0 +1,1 @@
+C:\Users\msg4r\Desktop\bar-android-v2\bar-android\app\build\intermediates\compiled_navigation_res\debug\compileDebugNavigationResources\navigation_nav_graph.xml.flat 

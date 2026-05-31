@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bar Inventory</string>
+    <string name="nav_bottles">Bottles</string>
+    <string name="nav_recipes">Recipes</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_admin">Admin</string>
+    <string name="action_logout">Logout</string>
+    <string name="action_settings">Server Settings</string>
+</resources>
